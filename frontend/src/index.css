@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-leaf-green: #16a34a;
+  --color-earth-brown: #634832;
+  --color-soft-mint: #f1f8f6;
+  --color-forest-dark: #064e3b;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+#root {
+  width: 100%;
+}
+
+@layer base {
+  body {
+    @apply bg-soft-mint text-forest-dark font-sans transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-gray-900 text-gray-50;
+  }
+}

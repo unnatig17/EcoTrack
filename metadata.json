@@ -1,0 +1,14 @@
+{
+  "name": "EcoTrack",
+  "description": "A smart, data-driven waste management platform featuring real-time reporting, AI classification, and impact analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI-powered waste classification",
+    "Real-time geolocation reporting",
+    "Interactive analytics dashboard",
+    "Sustainability guidance chatbot"
+  ]
+}
